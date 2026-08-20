@@ -1,10 +1,10 @@
-# Hi there, I'm Gianluca 👋
+### Hi there 👋
 
 ---
 
 ### 👨‍💻 About Me
 
-I am an **Information Technology Management student** at **UADE** and a **Junior Developer** focused on **Python, React, Astro, and Modern Web Development**. 
+I'm Gianluca, an **Information Technology Management student** at **UADE** and a **Junior Developer** focused on **Python, React, Astro, and Modern Web Development**. 
 
 - 🚀 **Co-Founder** at **Pino IT**, architecting modern digital solutions and scalable web experiences.
 - 🌏 **International Background**: Lived and worked in **Tokyo, Japan** (2023–2024), honing adaptability, discipline, and strong multicultural communication.
@@ -33,21 +33,5 @@ I am an **Information Technology Management student** at **UADE** and a **Junior
 ![CapCut](https://img.shields.io/badge/CapCut-000000?style=flat-square&logo=capcut&logoColor=white)
 
 ---
-
-### 💼 Experience Highlights
-
-- **Pino IT** *(Co-Founder & Web Developer | Aug 2025 – Present)*
-  - Designed and deployed scalable digital products leveraging **Astro** and **React**.
-  - Led end-to-end technical planning, UI/UX structure, and direct client tech consulting.
-- **Social Media & Community Management** *(Sep 2024 – Present)*
-  - Driving digital branding, content strategy, and multimedia assets.
-- **PRONTO (Tokyo, Japan)** *(Aug 2023 – May 2024)*
-  - Customer operations, POS management, and workflow coordination in a fast-paced bilingual Japanese environment.
-
----
-
-### 📫 Connect with Me
-
-- 💼 **LinkedIn**: [gianluca-chia](https://linkedin.com/in/gianluca-chia)
 
 ⭐️ *Open to work on innovative projects and IT opportunities!*
