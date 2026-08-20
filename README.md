@@ -1,7 +1,5 @@
 # Hi there, I'm Gianluca 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-gianluca--chia-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gianluca-chia)
-
 ---
 
 ### 👨‍💻 About Me
@@ -45,15 +43,6 @@ I am an **Information Technology Management student** at **UADE** and a **Junior
   - Driving digital branding, content strategy, and multimedia assets.
 - **PRONTO (Tokyo, Japan)** *(Aug 2023 – May 2024)*
   - Customer operations, POS management, and workflow coordination in a fast-paced bilingual Japanese environment.
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gianluca011&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Gianluca's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gianluca011&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
 
 ---
 
